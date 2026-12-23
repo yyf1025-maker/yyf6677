@@ -75,7 +75,11 @@ const rsvpForm = document.querySelector('#rsvp-form');
 const successMessage = document.querySelector('.success-message');
 
 document.querySelectorAll('[data-open-rsvp]').forEach((button) => {
-  button.addEventListener('click', () => dialog.showModal());
+  button.addEventListener('click', () => {
+    rsvpForm.hidden = false;
+    successMessage.hidden = true;
+    dialog.showModal();
+  });
 });
 
 document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
@@ -84,8 +88,22 @@ dialog.addEventListener('click', (event) => {
   if (event.target === dialog) dialog.close();
 });
 
+const formError = rsvpForm.querySelector('.form-error');
+
 rsvpForm.addEventListener('submit', (event) => {
   event.preventDefault();
+
+  if (!rsvpForm.checkValidity()) {
+    rsvpForm.querySelector(':invalid')?.focus();
+    formError.hidden = false;
+    return;
+  }
+
+  formError.hidden = true;
   rsvpForm.hidden = true;
   successMessage.hidden = false;
+});
+
+rsvpForm.addEventListener('input', () => {
+  if (rsvpForm.checkValidity()) formError.hidden = true;
 });

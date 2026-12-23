@@ -122,10 +122,11 @@
     <button class="dialog-close" type="button" aria-label="關閉">×</button>
     <p class="kicker">RSVP</p>
     <h2 id="rsvp-title">預約森屿市集</h2>
-    <form id="rsvp-form">
+    <form id="rsvp-form" novalidate>
       <label>姓名<input name="name" type="text" autocomplete="name" required placeholder="你的姓名" /></label>
       <label>電子郵件<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
       <label>入場人數<select name="guests"><option>1 位</option><option>2 位</option><option>3 位</option><option>4 位以上</option></select></label>
+      <p class="form-error" role="alert" hidden>請填寫姓名與有效的電子郵件。</p>
       <button class="primary-button submit-button" type="submit">送出預約</button>
     </form>
     <p class="success-message" role="status" hidden>預約已收到，我們在市集見。</p>
