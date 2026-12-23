@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="森屿市集：設計、手作與在地風味的一日聚會" />
+  <title>森屿市集 | Forest & Field</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到頁首">
+      <span class="brand-mark">森</span>
+      <span>森屿市集</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主要導覽">
+      <a href="#story">關於市集</a>
+      <a href="#vendors">參與攤位</a>
+      <a href="#schedule">活動流程</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-nav" aria-label="手機導覽">
+    <a href="#story">關於市集</a>
+    <a href="#vendors">參與攤位</a>
+    <a href="#schedule">活動流程</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero.jpg" alt="陽光灑落山間森林" />
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">TAIPEI · 10.24 SAT</p>
+        <h1 id="hero-title">森林裡的<br />週末聚會</h1>
+        <p class="hero-copy">與在地創作者、農友與老靈魂品牌，一起享受慢一點的秋日。</p>
+        <button class="primary-button" type="button" data-open-rsvp>預約入場 <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="hero-info" aria-label="活動資訊">
+        <div><span>時間</span><strong>10:00 — 17:00</strong></div>
+        <div><span>地點</span><strong>內湖‧大溝溪生態園區</strong></div>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-heading">
+        <p class="kicker">01 · ABOUT</p>
+        <h2>來這裡，<br />遇見生活中的好作品。</h2>
+      </div>
+      <div class="story-content">
+        <p>森屿市集是一場以自然、工藝與在地為核心的週末聚會。沒有匆忙的購物節奏，只留下與創作人對話的時間，以及為週末多留下一點餘韻。</p>
+        <div class="countdown" aria-label="距離活動開始">
+          <div><strong id="days">00</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Min</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vendors section" id="vendors">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="kicker">02 · MARKET</p>
+          <h2>本次選物</h2>
+        </div>
+        <p>每一位攤主，都有一個想被仔細聽見的故事。</p>
+      </div>
+      <div class="vendor-grid">
+        <article class="vendor-card vendor-card-large">
+          <img src="assets/ceramics.jpg" alt="陶藝杯與手作器皿" />
+          <div class="vendor-meta"><p><span>01</span> 器物 · CERAMICS</p><h3>山與土工作室</h3></div>
+        </article>
+        <article class="vendor-card">
+          <img src="assets/coffee.jpg" alt="烘焙咖啡豆" />
+          <div class="vendor-meta"><p><span>02</span> 飲品 · COFFEE</p><h3>後山咖啡</h3></div>
+        </article>
+        <article class="vendor-card">
+          <img src="assets/objects.jpg" alt="自然風格的居家用品" />
+          <div class="vendor-meta"><p><span>03</span> 生活 · OBJECTS</p><h3>一日家居</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="schedule section" id="schedule">
+      <div class="schedule-header">
+        <div>
+          <p class="kicker">03 · PROGRAM</p>
+          <h2>活動流程</h2>
+        </div>
+        <div class="schedule-tabs" role="tablist" aria-label="活動時間">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-period="morning">上午</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-period="afternoon">下午</button>
+        </div>
+      </div>
+      <div class="schedule-list" id="schedule-list" aria-live="polite"></div>
+    </section>
+
+    <section class="closing">
+      <img src="assets/forest.jpg" alt="茂密的森林步道" />
+      <div class="closing-overlay"></div>
+      <div class="closing-content">
+        <p>秋日限定，一起走進森林。</p>
+        <h2>見面在<br />森屿市集</h2>
+        <button class="light-button" type="button" data-open-rsvp>預約入場 <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">森</span><span>森屿市集</span></a>
+    <p>TAIPEI · TAIWAN</p>
+    <a href="mailto:hello@forestmarket.tw">hello@forestmarket.tw</a>
+  </footer>
+
+  <dialog class="rsvp-dialog" aria-labelledby="rsvp-title">
+    <button class="dialog-close" type="button" aria-label="關閉">×</button>
+    <p class="kicker">RSVP</p>
+    <h2 id="rsvp-title">預約森屿市集</h2>
+    <form id="rsvp-form">
+      <label>姓名<input name="name" type="text" autocomplete="name" required placeholder="你的姓名" /></label>
+      <label>電子郵件<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
+      <label>入場人數<select name="guests"><option>1 位</option><option>2 位</option><option>3 位</option><option>4 位以上</option></select></label>
+      <button class="primary-button submit-button" type="submit">送出預約</button>
+    </form>
+    <p class="success-message" role="status" hidden>預約已收到，我們在市集見。</p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
